@@ -1,0 +1,8 @@
+# credentials and live bot state never enter the repo
+*-creds.json
+creds.json
+.env
+bot-state.json
+*.log
+*.pid
+__pycache__/
